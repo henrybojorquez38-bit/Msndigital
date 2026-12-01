@@ -1,0 +1,8 @@
+{
+  "name": "Remix MSN.📧Digital",
+  "description": "Cuenta e identidad • Crear cuenta @msndigital.com con: ◦ Usuario + terminación obligatoria @msndigital.com ◦ Nombre completo ◦ Fecha de nacimiento ◦ CURP (18 caracteres) ◦ País de origen (por defecto México) ◦ Número de celular ◦ Domicilio ◦ Contraseña mínimo 8 caracteres, una letra y un número + confirmación • Iniciar sesión con: ◦ Correo @msndigital.com o acceso rápido msn@msn.com ◦ Contraseña ◦ Bloqueo de pantalla del dispositivo (PIN / Huella / Rostro) como segunda forma de acceso ◦ Link de “Olvidé mi contraseña” (visible, pero no se ve el flujo en capturas) • Gestionar su sesión / perfil: ◦ Ver su nombre y correo en el header ◦ Ajustes del perfil ◦ Historial de inicio de sesión ◦ Cambiar de cuenta ◦ Crear otra cuenta ◦ Cerrar sesión  Requisitos de edad\nSi no cumple con el requisito de edad para administrar su propia Cuenta de Google, debe contar con el permiso de su tutor legal, padre o madre para usar una Cuenta de Google. Asegúrese de que su tutor legal, padre o madre lean estas condiciones con usted.\n\nSi es un padre, madre o tutor legal y le permite a su hijo usar los servicios, se aplicarán estas condiciones a usted, y usted será responsable de la actividad que realice el niño en los servicios.\n\nAlgunos servicios de Google tienen requisitos de edad adicionales, según se describe en las políticas y condiciones adicionales específicas de los servicios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
